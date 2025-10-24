@@ -1,0 +1,7 @@
+{
+  "itemGroup.examplemod": "Example Mod Tab",
+  "block.examplemod.example_block": "Example Block",
+  "item.examplemod.example_item": "Example Item",
+  "item.examplemod.emergency_aid_platform": "Emergency Aid Platform",
+  "argument.examplemod.example_registry.notFound": "Command Error! "
+}
